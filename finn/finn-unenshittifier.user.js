@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Finn.no: Unenshittifier
 // @namespace    https://github.com/EmSixTeen/userscripts
-// @version      1.0.0
+// @version      1.1.0
 // @description  Hides ads, business links and other clutter on Finn.no.
 // @author       EmSixTeen
 // @match        https://www.finn.no/*
@@ -39,6 +39,13 @@
       when: h => h.textContent.includes('Trygg handel med Fiks ferdig')
               && h.closest('section[aria-label="Kjøp varen"]'),
       hideClosest: 'div.flex',
+    },
+
+    // "Utforsk" (AI themes) block
+    {
+      target: 'h2',
+      when: h => h.textContent.trim() === 'Utforsk',
+      hideClosest: 'div.col-span-full:not(.flex)',
     },
   ];
 
