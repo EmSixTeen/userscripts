@@ -1,0 +1,10 @@
+#!/bin/sh
+# Block commits that change a .user.js without bumping @version.
+fail=0
+for f in $(git diff --cached --name-only --diff-filter=M | grep '\.user\.js$'); do
+  if ! git diff --cached -U0 -- "$f" | grep -q '^+// @version'; then
+    echo "pre-commit: $f changed but @version not bumped" >&2
+    fail=1
+  fi
+done
+exit $fail
