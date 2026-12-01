@@ -1,13 +1,13 @@
 // ==UserScript==
-// @name        Scrimba Course Organizer (Multi-Color)
-// @namespace   Violentmonkey Scripts
-// @match       https://scrimba.com/*
-// @grant       GM_addStyle
-// @version     1.3
-// @author      EmSixTeen
-// @description Lime for Enrolled, Red for Unenrolled Pro, Blue for Unenrolled Free.
-// @updateURL   https://raw.githubusercontent.com/EmSixTeen/userscripts/main/scrimba/scrimba-course-organiser.user.js
-// @downloadURL https://raw.githubusercontent.com/EmSixTeen/userscripts/main/scrimba/scrimba-course-organiser.user.js
+// @name         Scrimba Course Organizer (Multi-Color)
+// @namespace    Violentmonkey Scripts
+// @version      1.3
+// @description  Lime for Enrolled, Red for Unenrolled Pro, Blue for Unenrolled Free.
+// @author       EmSixTeen
+// @match        https://scrimba.com/*
+// @grant        GM_addStyle
+// @updateURL    https://raw.githubusercontent.com/EmSixTeen/userscripts/main/scrimba/scrimba-course-organiser.user.js
+// @downloadURL  https://raw.githubusercontent.com/EmSixTeen/userscripts/main/scrimba/scrimba-course-organiser.user.js
 // ==/UserScript==
 
 (function() {
