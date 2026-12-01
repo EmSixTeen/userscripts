@@ -1,5 +1,5 @@
 // ==UserScript==
-// @name         Helsenorge – bulk download documents
+// @name         Helsenorge: Bulk download documents
 // @namespace    https://github.com/EmSixTeen/userscripts
 // @version      1.7.0
 // @description  Opens each document panel, grabs the download link and saves the file, one after another.

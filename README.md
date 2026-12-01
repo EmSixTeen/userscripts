@@ -2,18 +2,20 @@
 
 My userscripts. Install with Violentmonkey or Tampermonkey: click a link, then confirm. Scripts update automatically from this repo when `@version` increases.
 
-| Script | Site | Install |
-|---|---|---|
-| BBC Sport Football – Local Time & Countdown | bbc.com / bbc.co.uk | [install](https://raw.githubusercontent.com/EmSixTeen/userscripts/main/bbc/bbc-fixtures.user.js) |
-| Finn.no: expand description | finn.no | [install](https://raw.githubusercontent.com/EmSixTeen/userscripts/main/finn/finn-expand-description.user.js) |
-| Finn.no: highlight search terms on ad | finn.no | [install](https://raw.githubusercontent.com/EmSixTeen/userscripts/main/finn/finn-highlight-search-terms.user.js) |
-| GTAForums Quick Navigation Sidebar | gtaforums.com | [install](https://raw.githubusercontent.com/EmSixTeen/userscripts/main/gtaforums/gtaforums-quick-nav-sidebar.user.js) |
-| Helsenorge – bulk download documents | helsenorge.no | [install](https://raw.githubusercontent.com/EmSixTeen/userscripts/main/helsenorge/helsenorge-bulk-download-documents.user.js) |
-| Scrimba Course Organizer | scrimba.com | [install](https://raw.githubusercontent.com/EmSixTeen/userscripts/main/scrimba/scrimba-course-organiser.user.js) |
-| YT Buffer Fix (Obsidian Reader Mode) | youtube.com | [install](https://raw.githubusercontent.com/EmSixTeen/userscripts/main/youtube/yt-obsidian-clipper-buffer-fix.user.js) |
+| Script | Description | Site | Install |
+|---|---|---|---|
+| BBC Sport: Local time and countdown for fixtures | Converts UK kick-off times to local time, shows a country indicator (e.g. Norwegian time) and adds a live countdown. | bbc.com | [install](https://raw.githubusercontent.com/EmSixTeen/userscripts/main/bbc/bbc-fixtures.user.js) |
+| Finn.no: Expand description | Expands the collapsed ad description. | finn.no | [install](https://raw.githubusercontent.com/EmSixTeen/userscripts/main/finn/finn-expand-description.user.js) |
+| Finn.no: Highlight search terms on ad | Highlights your last search terms on ad pages. | finn.no | [install](https://raw.githubusercontent.com/EmSixTeen/userscripts/main/finn/finn-highlight-search-terms.user.js) |
+| GTAForums: Quick navigation sidebar | Adds a persistent sidebar map of forums and subforums. | gtaforums.com | [install](https://raw.githubusercontent.com/EmSixTeen/userscripts/main/gtaforums/gtaforums-quick-nav-sidebar.user.js) |
+| Helsenorge: Bulk download documents | Opens each document panel, grabs the download link and saves the file, one after another. | tjenester.helsenorge.no | [install](https://raw.githubusercontent.com/EmSixTeen/userscripts/main/helsenorge/helsenorge-bulk-download-documents.user.js) |
+| Scrimba: Course organizer | Color-codes courses: lime for enrolled, red for unenrolled Pro, blue for unenrolled free. | scrimba.com | [install](https://raw.githubusercontent.com/EmSixTeen/userscripts/main/scrimba/scrimba-course-organiser.user.js) |
+| YouTube: Buffer fix for Obsidian reader mode | Detects stalled playback and nudges the video to resume. | youtube.com | [install](https://raw.githubusercontent.com/EmSixTeen/userscripts/main/youtube/youtube-obsidian-buffer-fix.user.js) |
 
 ## Conventions
 
+- Name: `Site: Sentence-case function`. Description: one sentence, ending with a full stop.
+- Version: `x.y.z`.
 - Path: `<site>/<site>-<function>.user.js`
 - Header: `@namespace` = this repo URL, `@author` = EmSixTeen, `@updateURL`/`@downloadURL` = raw URL on `main`.
 - Increase `@version` on every change, or installed copies will not update.

@@ -1,8 +1,8 @@
 // ==UserScript==
-// @name         BBC Sport Football - Local Time & Countdown
+// @name         BBC Sport: Local time and countdown for fixtures
 // @namespace    https://github.com/EmSixTeen/userscripts
-// @version      3.0
-// @description  Converts UK times to local, adds a country name indicator (e.g., Norwegian time), and a live countdown.
+// @version      3.0.0
+// @description  Converts UK kick-off times to local time, shows a country indicator (e.g. Norwegian time) and adds a live countdown.
 // @author       EmSixTeen
 // @match        https://www.bbc.com/sport/football/scores-fixtures*
 // @match        https://www.bbc.co.uk/sport/football/scores-fixtures*

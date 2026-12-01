@@ -1,8 +1,8 @@
 // ==UserScript==
-// @name         GTAForums Quick Navigation Sidebar
+// @name         GTAForums: Quick navigation sidebar
 // @namespace    https://github.com/EmSixTeen/userscripts
-// @version      1.0
-// @description  Adds a persistent sidebar map of forums and subforums for easy navigation.
+// @version      1.0.0
+// @description  Adds a persistent sidebar map of forums and subforums.
 // @author       EmSixTeen
 // @match        https://gtaforums.com/*
 // @run-at       document-end

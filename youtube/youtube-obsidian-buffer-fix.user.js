@@ -1,14 +1,14 @@
 // ==UserScript==
-// @name         YT Buffer Fix (Obsidian Reader Mode)
+// @name         YouTube: Buffer fix for Obsidian reader mode
 // @namespace    https://github.com/EmSixTeen/userscripts
-// @version      2.1
-// @description  Detects stalled YouTube playback (e.g. in Obsidian reader mode) and nudges the video to resume.
+// @version      2.1.0
+// @description  Detects stalled playback and nudges the video to resume.
 // @author       EmSixTeen
 // @match        https://www.youtube.com/watch*
 // @run-at       document-idle
 // @grant        none
-// @updateURL    https://raw.githubusercontent.com/EmSixTeen/userscripts/main/youtube/yt-obsidian-clipper-buffer-fix.user.js
-// @downloadURL  https://raw.githubusercontent.com/EmSixTeen/userscripts/main/youtube/yt-obsidian-clipper-buffer-fix.user.js
+// @updateURL    https://raw.githubusercontent.com/EmSixTeen/userscripts/main/youtube/youtube-obsidian-buffer-fix.user.js
+// @downloadURL  https://raw.githubusercontent.com/EmSixTeen/userscripts/main/youtube/youtube-obsidian-buffer-fix.user.js
 // ==/UserScript==
 
 (function () {
