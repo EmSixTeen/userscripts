@@ -1,9 +1,10 @@
 // ==UserScript==
 // @name         Scrimba: Course organizer
 // @namespace    Violentmonkey Scripts
-// @version      1.3.0
+// @version      1.3.1
 // @description  Color-codes courses: lime for enrolled, red for unenrolled Pro, blue for unenrolled free.
 // @author       EmSixTeen
+// @license      MIT
 // @match        https://scrimba.com/*
 // @grant        GM_addStyle
 // @updateURL    https://raw.githubusercontent.com/EmSixTeen/userscripts/main/scrimba/scrimba-course-organiser.user.js

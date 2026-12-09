@@ -22,3 +22,7 @@ My userscripts. Install with Violentmonkey or Tampermonkey: click a link, then c
 - Path: `<site>/<site>-<function>.user.js`
 - Header: `@namespace` = this repo URL, `@author` = EmSixTeen, `@updateURL`/`@downloadURL` = raw URL on `main`.
 - Increase `@version` on every change, or installed copies will not update.
+
+## Licence
+
+MIT. See [LICENSE](LICENSE).

@@ -1,9 +1,10 @@
 // ==UserScript==
 // @name         Finn.no: Highlight search terms on ad
 // @namespace    https://github.com/EmSixTeen/userscripts
-// @version      1.0.0
+// @version      1.0.1
 // @description  Highlights your last search terms on ad pages.
 // @author       EmSixTeen
+// @license      MIT
 // @match        https://www.finn.no/*
 // @run-at       document-idle
 // @grant        none

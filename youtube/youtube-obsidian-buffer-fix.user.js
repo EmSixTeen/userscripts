@@ -1,9 +1,10 @@
 // ==UserScript==
 // @name         YouTube: Buffer fix for Obsidian reader mode
 // @namespace    https://github.com/EmSixTeen/userscripts
-// @version      2.1.0
+// @version      2.1.1
 // @description  Detects stalled playback and nudges the video to resume.
 // @author       EmSixTeen
+// @license      MIT
 // @match        https://www.youtube.com/watch*
 // @run-at       document-idle
 // @grant        none

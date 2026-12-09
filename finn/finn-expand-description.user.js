@@ -1,9 +1,10 @@
 // ==UserScript==
 // @name         Finn.no: Expand description
 // @namespace    https://github.com/EmSixTeen/userscripts
-// @version      1.0.0
+// @version      1.0.1
 // @description  Expands the collapsed ad description.
 // @author       EmSixTeen
+// @license      MIT
 // @match        https://www.finn.no/*
 // @run-at       document-idle
 // @grant        none

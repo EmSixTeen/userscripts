@@ -1,9 +1,10 @@
 // ==UserScript==
 // @name         Gemini: Show last-modified date in sidebar
 // @namespace    https://github.com/EmSixTeen/userscripts
-// @version      0.1.2
+// @version      0.1.3
 // @description  Shows when each chat was last modified in the Gemini sidebar. Warns visibly if it stops working.
 // @author       EmSixTeen
+// @license      MIT
 // @match        https://gemini.google.com/*
 // @noframes
 // @run-at       document-start

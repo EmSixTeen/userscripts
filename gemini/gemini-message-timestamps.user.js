@@ -1,9 +1,10 @@
 // ==UserScript==
 // @name         Gemini: Show message timestamps
 // @namespace    https://github.com/EmSixTeen/userscripts
-// @version      0.1.9
+// @version      0.1.10
 // @description  Shows the time of each message exchange in a Gemini chat. Warns visibly if it stops working.
 // @author       EmSixTeen
+// @license      MIT
 // @match        https://gemini.google.com/*
 // @noframes
 // @run-at       document-start
