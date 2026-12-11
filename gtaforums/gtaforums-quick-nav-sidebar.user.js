@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         GTAForums: Quick navigation sidebar
 // @namespace    https://github.com/EmSixTeen/userscripts
-// @version      2.3.7
+// @version      2.4.2
 // @description  Adds a collapsible sidebar map of forums and subforums beside the page content.
 // @author       EmSixTeen
 // @license      MIT
@@ -118,6 +118,13 @@
     }
 
     .gtaf-nav__title {
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      font-family: Oswald;
+    }
+
+    /* Art Deco font and pink glow: GTAForums VI theme only */
+    html[data-gtaf-theme="12"] .gtaf-nav__title {
       /* em units: the glow scales with the font size */
       text-shadow:
         0 0 0.06em #fff,
@@ -126,8 +133,6 @@
         0 0 0.83em #f09,
         0 0 1.39em #f09,
         0 0 1.67em #f09;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
       font-family: 'GTAArtDeco_Regular';
     }
 
@@ -209,8 +214,12 @@
       font-weight: bold;
       letter-spacing: 0.06em;
       text-transform: uppercase;
-      font-family: 'GTAArtDeco_Regular';
+      font-family: Oswald;
       opacity: .7;
+    }
+
+    html[data-gtaf-theme="12"] .gtaf-nav__label {
+      font-family: 'GTAArtDeco_Regular';
     }
 
     .gtaf-nav__label:hover {
@@ -262,6 +271,16 @@
 
     .gtaf-nav__sub a {
       padding-inline-start: var(--gtaf-nav-sub-indent);
+      font-family: inherit; /* the page's normal font, not Oswald */
+      font-size: .75rem;
+      font-weight: normal;
+      letter-spacing: unset;
+      text-shadow: unset;
+      opacity: .85;
+    }
+
+    html[data-gtaf-theme="12"] .gtaf-nav__sub a {
+      font-weight: bold;
       font-family:
         "GTAArtDeco_Regular",
         "Inter",
@@ -275,11 +294,6 @@
         "Apple Color Emoji",
         "Segoe UI Emoji",
         "Segoe UI Symbol";
-      font-size: .75rem;
-      font-weight: bold;
-      letter-spacing: unset;
-      text-shadow: unset;
-      opacity: .85;
     }
 
     /* Forums with subforums: link on the left, +/- button on the right */
@@ -352,7 +366,18 @@
   `;
 
 
+  // Theme ID: from the footer theme menu, else from the built CSS path (css_built_<id>)
+  function detectTheme() {
+    const checked = document.querySelector('#elNavTheme_menu .ipsMenu_itemChecked button[name="id"]');
+    if (checked && checked.value) return checked.value;
+    const css = document.querySelector('link[href*="css_built_"]');
+    const m = css && css.href.match(/css_built_(\d+)/);
+    return m ? m[1] : null;
+  }
+
   function addStyle() {
+    const theme = detectTheme();
+    if (theme) document.documentElement.dataset.gtafTheme = theme;
     if (document.getElementById('gtaf-nav-style')) return;
     const s = document.createElement('style');
     s.id = 'gtaf-nav-style';
